@@ -10,3 +10,7 @@ path = "2026/1/main.rs"
 [[bin]]
 name = "2026-2"
 path = "2026/2/main.rs"
+
+[[bin]]
+name = "2026-3"
+path = "2026/3/main.rs"
